@@ -76,7 +76,7 @@ PYTHONPATH=src python scripts/seed_dynamodb.py --table-name ResumeDataTable-prod
 ### 1. Validate SAM Template & Run Pytest
 
 ```powershell
-cd C:\Users\khadk\.gemini\antigravity\scratch\serverless-resume-api
+cd serverless-resume-api
 $env:PYTHONPATH = "src"
 .\.venv\Scripts\cfn-lint.exe template.yaml
 .\.venv\Scripts\python.exe -m pytest -v tests
