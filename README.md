@@ -76,7 +76,7 @@ PYTHONPATH=src python scripts/seed_dynamodb.py --table-name ResumeDataTable-prod
 ### 1. Validate SAM Template & Run Pytest
 
 ```powershell
-cd C:\Users\khadk\.gemini\antigravity\scratch\serverless-resume-api
+cd serverless-resume-api
 $env:PYTHONPATH = "src"
 .\.venv\Scripts\cfn-lint.exe template.yaml
 .\.venv\Scripts\python.exe -m pytest -v tests
@@ -93,4 +93,3 @@ Query with the default local API key:
 ```bash
 curl -H "x-api-key: dev-resume-api-key-12345" http://127.0.0.1:8000/resume/personal
 ```
-
